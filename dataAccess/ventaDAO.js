@@ -3,7 +3,7 @@ const { Venta } = require('../models');
 class VentaDAO {
     constructor() {}
 
-    async createVenta(total, iva) {
+    async crearVenta(total, iva) {
         try {
             const venta = await Venta.create({ total, iva });
             return venta;
